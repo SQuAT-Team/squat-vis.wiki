@@ -28,6 +28,9 @@ The visualization server is written in Java and visualizations can be viewed in 
 ## Usage
 In order to send data do the server you can either implement the [Connector Interface](https://github.com/SQuAT-Team/squat-vis/wiki/ConnectorInterface) to use it with your own optimization tool. You can also download the test clients from the [release page](https://github.com/SQuAT-Team/squat-vis/releases) and send existing experiment data to the visualization server.
 
+To send the experiment data, first extract the ZIP-file. Then open a console in the new directory and start the client. For example, to send the test project you can use the following command:
+> java -jar TestData-TestClient.jar
+
 ## Development
 
 The following tools are necessary for the development:
