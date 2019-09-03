@@ -11,10 +11,10 @@ The visualization server is written in Java and visualizations can be viewed in 
 ## Install
 
 1. **Glassfish 5.0**:
-    1. Download from the [official site](https://javaee.github.io/glassfish/download)
+    1. Download (Full Platform) from the [official site](https://javaee.github.io/glassfish/download)
     2. Extract to a directory with write access
     3. Start the server as explained in the README
-2. **Configure Server** _(Optional)_:
+2. **Configure Glassfish Server** _(Optional)_:
     1. Open the UI of the server (usually http://localhost:4848)
     2. Search for the _JVM Settings_ in the _Configurations_
     3. Increase memory from _-Xmx512m_ to _-Xmx4096m_
